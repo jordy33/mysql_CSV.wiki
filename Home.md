@@ -9,4 +9,37 @@ SHOW VARIABLES LIKE "secure_file_priv";
 +------------------+-----------------------+
 | secure_file_priv | /var/lib/mysql-files/ |
 +------------------+-----------------------+
+
+create table apn (
+  id int auto_increment not null primary key,
+  name varchar(256),
+  phone varchar(256),
+  company varchar(256),
+  imei varchar(256),
+  apn varchar(256),
+  user varchar(256),
+  password varchar(256)
+);
+create table temp_apn (
+  name varchar(256),
+  phone varchar(256),
+  company varchar(256),
+  imei varchar(256),
+  apn varchar(256),
+  user varchar(256),
+  password varchar(256)
+);
+
+LOAD DATA INFILE '/var/lib/mysql-files/apn.csv'
+INTO TABLE temp_apn
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+delete from temp_apn where LENGTH(imei)=0
+
+insert into apn (name,phone,company,imei,apn,user,password) select name,phone,company,imei,apn,user,password from temp_apn;
+
+4785 Records
 ```
