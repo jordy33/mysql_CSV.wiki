@@ -43,3 +43,10 @@ insert into apn (name,phone,company,imei,apn,user,password) select name,phone,co
 
 4785 Records
 ```
+
+
+Monitor Connections
+```
+show status where `variable_name` = 'Threads_connected';
+show processlist;
+```
