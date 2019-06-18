@@ -1,5 +1,12 @@
 IP local: 172.31.25.199
 
+Create user
+```
+CREATE USER 'gpscontrol'@'%' IDENTIFIED BY 'qazwsxedc';
+GRANT ALL ON `%`.* TO gpscontrol@`%`
+```
+
+Create databases
 ```
 create database cygnus;
 create database earth;
