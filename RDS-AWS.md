@@ -1,9 +1,18 @@
 IP local: 172.31.25.199
+mysql -h 172.31.25.199 -u root -p
 
 Create user
 ```
 CREATE USER 'gpscontrol'@'%' IDENTIFIED BY 'qazwsxedc';
-GRANT ALL ON `%`.* TO gpscontrol@`%`
+GRANT ALL ON `cygnus`.* TO gpscontrol@`%`;
+GRANT ALL ON `jupiter`.* TO gpscontrol@`%`;
+GRANT ALL ON `sun`.* TO gpscontrol@`%`;
+GRANT ALL ON `earth`.* TO gpscontrol@`%`;
+GRANT ALL ON `mars`.* TO gpscontrol@`%`;
+GRANT ALL ON `mercury`.* TO gpscontrol@`%`;
+GRANT ALL ON `orion`.* TO gpscontrol@`%`;
+GRANT ALL ON `pluton`.* TO gpscontrol@`%`;
+GRANT ALL ON `venus`.* TO gpscontrol@`%`;
 ```
 
 Drop Databases;
@@ -39,5 +48,13 @@ mysqldump -u root -p --all-databases > all_databases.sql
 Connect to database
 ```
 mysql -h 172.31.25.199 -u root -p
-mysql -h 172.31.25.199 -u root -p --one-database cygnus < all_databases.sql
+mysql -h 172.31.25.199 -u root -p --one-database cygnus < all_databases.sql;
+mysql -h 172.31.25.199 -u root -p --one-database earth < all_databases.sql;
+mysql -h 172.31.25.199 -u root -p --one-database jupiter < all_databases.sql;
+mysql -h 172.31.25.199 -u root -p --one-database mars < all_databases.sql;
+mysql -h 172.31.25.199 -u root -p --one-database mercury < all_databases.sql;
+mysql -h 172.31.25.199 -u root -p --one-database orion < all_databases.sql;
+mysql -h 172.31.25.199 -u root -p --one-database pluton < all_databases.sql;
+mysql -h 172.31.25.199 -u root -p --one-database sun < all_databases.sql;
+mysql -h 172.31.25.199 -u root -p --one-database venus < all_databases.sql;
 ```
