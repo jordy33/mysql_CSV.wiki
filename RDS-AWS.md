@@ -6,6 +6,18 @@ CREATE USER 'gpscontrol'@'%' IDENTIFIED BY 'qazwsxedc';
 GRANT ALL ON `%`.* TO gpscontrol@`%`
 ```
 
+Drop Databases;
+```
+drop database cygnus;
+drop database earth;
+drop database jupiter;
+drop database mars;
+drop database mercury;
+drop database orion;
+drop database pluton;
+drop database sun;
+drop database venus;
+```
 Create databases
 ```
 create database cygnus;
@@ -16,7 +28,7 @@ create database mercury;
 create database orion;
 create database pluton;
 create database sun;
-create database venus'
+create database venus;
 ```
 
 Backup
