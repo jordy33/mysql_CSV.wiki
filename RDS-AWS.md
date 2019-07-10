@@ -59,3 +59,13 @@ mysql -h 172.31.25.199 -u root -p --one-database pluton < all_databases.sql;
 mysql -h 172.31.25.199 -u root -p --one-database sun < all_databases.sql;
 mysql -h 172.31.25.199 -u root -p --one-database venus < all_databases.sql;
 ```
+Deactivate local mysql
+```
+sudo service mysql stop
+```
+Deactivate start
+```
+sudo vim /etc/init/mysql.conf
+```
+
+Comment out the start on line near the top of the file, the start on might be spread across two lines, so comment out both. (comment adding # at the beginning)
