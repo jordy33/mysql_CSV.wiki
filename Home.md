@@ -50,3 +50,12 @@ Monitor Connections
 show status where `variable_name` = 'Threads_connected';
 show processlist;
 ```
+
+Create a CSV file
+```
+SELECT imei
+FROM imeis
+INTO OUTFILE '/var/lib/mysql-files/cp.csv' 
+FIELDS TERMINATED BY ',' 
+LINES TERMINATED BY '\n';
+```
