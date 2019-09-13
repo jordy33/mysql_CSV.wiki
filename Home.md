@@ -2,7 +2,7 @@ MySQL import CSV
 
 Important!!!
 
-The CSV file must have all the string files between quotes (")
+The CSV file must have all the string fields between quotes (")
 
 
 SHOW VARIABLES LIKE "secure_file_priv";
