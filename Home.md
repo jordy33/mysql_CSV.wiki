@@ -57,3 +57,8 @@ INTO OUTFILE '/var/lib/mysql-files/cp.csv'
 FIELDS TERMINATED BY ',' 
 LINES TERMINATED BY '\n';
 ```
+### Get records from tables
+
+SELECT table_name, table_rows
+   ->FROM INFORMATION_SCHEMA.TABLES
+   ->WHERE TABLE_SCHEMA = 'mercury';
