@@ -31,13 +31,13 @@ create table temp_a21 (
 );
 
 LOAD DATA INFILE '/var/lib/mysql-files/a21.csv'
-INTO TABLE temp_apn
+INTO TABLE temp_a21
 FIELDS TERMINATED BY ','
 ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 ROWS;
 
-delete from temp_apn where LENGTH(imei)=0
+delete from temp_a21 where LENGTH(imei)=0
 
 insert into a21 (imei,port,apn,user,password) select imei,port,apn,user,password from temp_a21;
 
