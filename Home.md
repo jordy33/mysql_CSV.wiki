@@ -37,8 +37,6 @@ ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 ROWS;
 
-delete from temp_a21 where LENGTH(imei)=0
-
 insert into a21 (imei,port,apn,user,password) select imei,port,apn,user,password from temp_a21;
 
 4785 Records
