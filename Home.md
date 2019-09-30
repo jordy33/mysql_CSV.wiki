@@ -16,18 +16,18 @@ SHOW VARIABLES LIKE "secure_file_priv";
 
 create table a21 (
   id int auto_increment not null primary key,
-  imei varchar(256),
-  port varchar(256), 
-  apn varchar(256),
-  user varchar(256),
-  password varchar(256)
+  imei varchar(255),
+  port varchar(255), 
+  apn varchar(255),
+  user varchar(255),
+  password varchar(255)
 );
 create table temp_a21 (
-  imei varchar(256),
-  port varchar(256), 
-  apn varchar(256),
-  user varchar(256),
-  password varchar(256)
+  imei varchar(255),
+  port varchar(255), 
+  apn varchar(255),
+  user varchar(255),
+  password varchar(255)
 );
 
 LOAD DATA INFILE '/var/lib/mysql-files/a21.csv'
